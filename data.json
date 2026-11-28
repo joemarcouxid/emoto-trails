@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "spots": {
   "devils-gulch": {
    "signals": [],
@@ -18,7 +18,7 @@
     "elevFt": 5390,
     "miles": 7.9,
     "depthIn": 6,
-    "date": "2026-11-26"
+    "date": "2026-11-27"
    }
   },
   "beehive": {
@@ -53,7 +53,7 @@
     "elevFt": 4330,
     "miles": 3.3,
     "depthIn": 7,
-    "date": "2026-11-26"
+    "date": "2026-11-27"
    }
   },
   "mission-ridge": {
@@ -73,7 +73,7 @@
     "elevFt": 5390,
     "miles": 2.9,
     "depthIn": 6,
-    "date": "2026-11-26"
+    "date": "2026-11-27"
    }
   },
   "tronsen": {
@@ -109,7 +109,7 @@
     "elevFt": 5390,
     "miles": 4.1,
     "depthIn": 6,
-    "date": "2026-11-26"
+    "date": "2026-11-27"
    }
   },
   "mad-river": {
@@ -174,7 +174,7 @@
     "elevFt": 3590,
     "miles": 8.7,
     "depthIn": 2,
-    "date": "2026-11-26"
+    "date": "2026-11-27"
    }
   },
   "stemilt": {
@@ -194,7 +194,7 @@
     "elevFt": 4330,
     "miles": 4.0,
     "depthIn": 7,
-    "date": "2026-11-26"
+    "date": "2026-11-27"
    }
   },
   "naneum": {
@@ -204,8 +204,8 @@
     "station": "Trough",
     "elevFt": 5480,
     "miles": 5.5,
-    "depthIn": 12,
-    "date": "2026-11-26"
+    "depthIn": 11,
+    "date": "2026-11-27"
    }
   },
   "taneum": {
@@ -350,8 +350,8 @@
     "station": "Green Lake",
     "elevFt": 5920,
     "miles": 7.6,
-    "depthIn": 16,
-    "date": "2026-11-26"
+    "depthIn": 19,
+    "date": "2026-11-27"
    }
   },
   "reiter": {
@@ -393,7 +393,7 @@
     "elevFt": 3360,
     "miles": 20.8,
     "depthIn": 0,
-    "date": "2026-11-26"
+    "date": "2026-11-27"
    }
   },
   "elbe-hills": {
@@ -413,16 +413,16 @@
     "elevFt": 3170,
     "miles": 11.8,
     "depthIn": 0,
-    "date": "2026-11-26"
+    "date": "2026-11-27"
    }
   }
  },
  "sources": {
-  "osm": "failed, kept last copy: all overpass servers failed",
-  "usfs_trails": "ok, 37 segments, 28 trails",
+  "osm": "ok, 426 segments",
+  "usfs_trails": "ok, 102 segments, 83 trails",
   "usfs_orv_roads": "ok, 1 roads",
   "greendot": "ok, 2127 ORV segments, 333 street-legal-only",
-  "branches": "ok, 1047 segments",
+  "branches": "ok, 1022 segments",
   "parking": "ok",
   "fires": "ok",
   "usfs_alerts": "ok, 71 alerts scanned",
