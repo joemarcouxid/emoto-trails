@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "spots": {
   "devils-gulch": {
    "signals": [],
@@ -18,7 +18,7 @@
     "elevFt": 5390,
     "miles": 7.9,
     "depthIn": 6,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    }
   },
   "beehive": {
@@ -52,8 +52,8 @@
     "station": "Upper Wheeler",
     "elevFt": 4330,
     "miles": 3.3,
-    "depthIn": 7,
-    "date": "2026-11-28"
+    "depthIn": 8,
+    "date": "2026-11-29"
    }
   },
   "mission-ridge": {
@@ -73,7 +73,7 @@
     "elevFt": 5390,
     "miles": 2.9,
     "depthIn": 6,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    }
   },
   "tronsen": {
@@ -109,7 +109,7 @@
     "elevFt": 5390,
     "miles": 4.1,
     "depthIn": 6,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    }
   },
   "mad-river": {
@@ -173,8 +173,8 @@
     "station": "Pope Ridge",
     "elevFt": 3590,
     "miles": 8.7,
-    "depthIn": 2,
-    "date": "2026-11-28"
+    "depthIn": 5,
+    "date": "2026-11-29"
    }
   },
   "stemilt": {
@@ -193,8 +193,8 @@
     "station": "Upper Wheeler",
     "elevFt": 4330,
     "miles": 4.0,
-    "depthIn": 7,
-    "date": "2026-11-28"
+    "depthIn": 8,
+    "date": "2026-11-29"
    }
   },
   "naneum": {
@@ -204,8 +204,8 @@
     "station": "Trough",
     "elevFt": 5480,
     "miles": 5.5,
-    "depthIn": 11,
-    "date": "2026-11-28"
+    "depthIn": 13,
+    "date": "2026-11-29"
    }
   },
   "taneum": {
@@ -350,8 +350,8 @@
     "station": "Green Lake",
     "elevFt": 5920,
     "miles": 7.6,
-    "depthIn": 18,
-    "date": "2026-11-28"
+    "depthIn": 16,
+    "date": "2026-11-29"
    }
   },
   "reiter": {
@@ -393,7 +393,7 @@
     "elevFt": 3360,
     "miles": 20.8,
     "depthIn": 0,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    }
   },
   "elbe-hills": {
@@ -413,7 +413,7 @@
     "elevFt": 3170,
     "miles": 11.8,
     "depthIn": 0,
-    "date": "2026-11-28"
+    "date": "2026-11-29"
    }
   }
  },
@@ -425,7 +425,7 @@
   "branches": "ok, 1038 segments",
   "parking": "ok",
   "fires": "ok",
-  "usfs_alerts": "ok, 71 alerts scanned",
+  "usfs_alerts": "ok, 70 alerts scanned",
   "snotel": "ok, 16 spots near a station, 7 readings"
  }
 }
