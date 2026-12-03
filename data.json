@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "spots": {
   "devils-gulch": {
    "signals": [],
@@ -18,7 +18,7 @@
     "elevFt": 5390,
     "miles": 7.9,
     "depthIn": 7,
-    "date": "2026-12-01"
+    "date": "2026-12-02"
    }
   },
   "beehive": {
@@ -53,7 +53,7 @@
     "elevFt": 4330,
     "miles": 3.3,
     "depthIn": 9,
-    "date": "2026-12-01"
+    "date": "2026-12-02"
    }
   },
   "mission-ridge": {
@@ -73,7 +73,7 @@
     "elevFt": 5390,
     "miles": 2.9,
     "depthIn": 7,
-    "date": "2026-12-01"
+    "date": "2026-12-02"
    }
   },
   "tronsen": {
@@ -109,7 +109,7 @@
     "elevFt": 5390,
     "miles": 4.1,
     "depthIn": 7,
-    "date": "2026-12-01"
+    "date": "2026-12-02"
    }
   },
   "mad-river": {
@@ -138,6 +138,12 @@
    "signals": [
     {
      "level": "warn",
+     "text": "The Forest Service record for Alder Ridge ORV Trailhead wasn't found in today's check.",
+     "url": "https://www.fs.usda.gov/recarea/okawen/recarea/?recid=58635",
+     "src": "parking check"
+    },
+    {
+     "level": "warn",
      "text": "Forest Service alert mentions Chiwawa: Storm Damaged Roads Closure on Wenatchee River District (since May 20, 2026)",
      "url": "https://www.fs.usda.gov/r06/okanogan-wenatchee/alerts/storm-damaged-roads-closure-wenatchee-river-district",
      "src": "Forest Service alerts"
@@ -154,11 +160,7 @@
     },
     {
      "name": "Alder Ridge ORV Trailhead",
-     "check": "ok",
-     "movedM": 1,
-     "lat": 47.85121,
-     "lon": -120.66101,
-     "status": "none"
+     "check": "missing"
     },
     {
      "name": "Chikamin Tie ORV Trailhead",
@@ -174,7 +176,7 @@
     "elevFt": 3590,
     "miles": 8.7,
     "depthIn": 6,
-    "date": "2026-12-01"
+    "date": "2026-12-02"
    }
   },
   "stemilt": {
@@ -194,7 +196,7 @@
     "elevFt": 4330,
     "miles": 4.0,
     "depthIn": 9,
-    "date": "2026-12-01"
+    "date": "2026-12-02"
    }
   },
   "naneum": {
@@ -204,8 +206,8 @@
     "station": "Trough",
     "elevFt": 5480,
     "miles": 5.5,
-    "depthIn": 13,
-    "date": "2026-11-30"
+    "depthIn": 12,
+    "date": "2026-12-01"
    }
   },
   "taneum": {
@@ -240,20 +242,16 @@
   "little-naches": {
    "signals": [
     {
-     "level": "closed",
-     "text": "Longmire Meadow OHV staging is marked closed by the Forest Service.",
+     "level": "warn",
+     "text": "The Forest Service record for Longmire Meadow OHV staging wasn't found in today's check.",
      "url": "https://www.fs.usda.gov/recarea/okawen/recarea/?recid=58361",
-     "src": "official site status"
+     "src": "parking check"
     }
    ],
    "parking": [
     {
      "name": "Longmire Meadow OHV staging",
-     "check": "ok",
-     "movedM": 1,
-     "lat": 47.02738,
-     "lon": -121.15316,
-     "status": "closed"
+     "check": "missing"
     },
     {
      "name": "Kaner Flat Campground",
@@ -305,7 +303,14 @@
    "snow": null
   },
   "methow-sawtooth": {
-   "signals": [],
+   "signals": [
+    {
+     "level": "warn",
+     "text": "The Forest Service record for Crater Creek Trailhead wasn't found in today's check.",
+     "url": "https://www.fs.usda.gov/recarea/okawen/recarea/?recid=59165",
+     "src": "parking check"
+    }
+   ],
    "parking": [
     {
      "name": "Foggy Dew Trailhead",
@@ -317,11 +322,7 @@
     },
     {
      "name": "Crater Creek Trailhead",
-     "check": "ok",
-     "movedM": 0,
-     "lat": 48.22037,
-     "lon": -120.26789,
-     "status": "none"
+     "check": "missing"
     }
    ],
    "snow": null
@@ -350,8 +351,8 @@
     "station": "Green Lake",
     "elevFt": 5920,
     "miles": 7.6,
-    "depthIn": 21,
-    "date": "2026-12-01"
+    "depthIn": 20,
+    "date": "2026-12-02"
    }
   },
   "reiter": {
@@ -393,7 +394,7 @@
     "elevFt": 3360,
     "miles": 20.8,
     "depthIn": 0,
-    "date": "2026-12-01"
+    "date": "2026-12-02"
    }
   },
   "elbe-hills": {
@@ -412,17 +413,17 @@
     "station": "Mowich",
     "elevFt": 3170,
     "miles": 11.8,
-    "depthIn": 2,
-    "date": "2026-12-01"
+    "depthIn": 0,
+    "date": "2026-12-02"
    }
   }
  },
  "sources": {
-  "osm": "ok, 426 segments",
-  "usfs_trails": "ok, 102 segments, 83 trails",
+  "osm": "failed, kept last copy: all overpass servers failed",
+  "usfs_trails": "ok, 37 segments, 28 trails",
   "usfs_orv_roads": "ok, 1 roads",
   "greendot": "ok, 2127 ORV segments, 333 street-legal-only",
-  "branches": "ok, 1017 segments",
+  "branches": "ok, 1058 segments",
   "parking": "ok",
   "fires": "ok",
   "usfs_alerts": "ok, 69 alerts scanned",
