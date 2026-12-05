@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "spots": {
   "devils-gulch": {
    "signals": [],
@@ -17,8 +17,8 @@
     "station": "Grouse Camp",
     "elevFt": 5390,
     "miles": 7.9,
-    "depthIn": 8,
-    "date": "2026-12-03"
+    "depthIn": 9,
+    "date": "2026-12-04"
    }
   },
   "beehive": {
@@ -52,8 +52,8 @@
     "station": "Upper Wheeler",
     "elevFt": 4330,
     "miles": 3.3,
-    "depthIn": 11,
-    "date": "2026-12-03"
+    "depthIn": 12,
+    "date": "2026-12-04"
    }
   },
   "mission-ridge": {
@@ -72,8 +72,8 @@
     "station": "Grouse Camp",
     "elevFt": 5390,
     "miles": 2.9,
-    "depthIn": 8,
-    "date": "2026-12-03"
+    "depthIn": 9,
+    "date": "2026-12-04"
    }
   },
   "tronsen": {
@@ -108,8 +108,8 @@
     "station": "Grouse Camp",
     "elevFt": 5390,
     "miles": 4.1,
-    "depthIn": 8,
-    "date": "2026-12-03"
+    "depthIn": 9,
+    "date": "2026-12-04"
    }
   },
   "mad-river": {
@@ -174,7 +174,7 @@
     "elevFt": 3590,
     "miles": 8.7,
     "depthIn": 9,
-    "date": "2026-12-03"
+    "date": "2026-12-04"
    }
   },
   "stemilt": {
@@ -193,8 +193,8 @@
     "station": "Upper Wheeler",
     "elevFt": 4330,
     "miles": 4.0,
-    "depthIn": 11,
-    "date": "2026-12-03"
+    "depthIn": 12,
+    "date": "2026-12-04"
    }
   },
   "naneum": {
@@ -204,8 +204,8 @@
     "station": "Trough",
     "elevFt": 5480,
     "miles": 5.5,
-    "depthIn": 13,
-    "date": "2026-12-03"
+    "depthIn": 16,
+    "date": "2026-12-04"
    }
   },
   "taneum": {
@@ -351,7 +351,7 @@
     "elevFt": 5920,
     "miles": 7.6,
     "depthIn": 21,
-    "date": "2026-12-03"
+    "date": "2026-12-04"
    }
   },
   "reiter": {
@@ -392,8 +392,8 @@
     "station": "Deer Pass",
     "elevFt": 3360,
     "miles": 20.8,
-    "depthIn": 2,
-    "date": "2026-12-03"
+    "depthIn": 1,
+    "date": "2026-12-04"
    }
   },
   "elbe-hills": {
@@ -413,16 +413,16 @@
     "elevFt": 3170,
     "miles": 11.8,
     "depthIn": 0,
-    "date": "2026-12-03"
+    "date": "2026-12-04"
    }
   }
  },
  "sources": {
-  "osm": "failed, kept last copy: all overpass servers failed",
-  "usfs_trails": "ok, 37 segments, 28 trails",
+  "osm": "ok, 426 segments",
+  "usfs_trails": "ok, 102 segments, 83 trails",
   "usfs_orv_roads": "ok, 1 roads",
   "greendot": "ok, 2127 ORV segments, 333 street-legal-only",
-  "branches": "failed, kept last copy: all overpass servers failed",
+  "branches": "ok, 1038 segments",
   "parking": "ok",
   "fires": "ok",
   "usfs_alerts": "ok, 69 alerts scanned",
