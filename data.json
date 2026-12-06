@@ -1,25 +1,15 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "spots": {
   "devils-gulch": {
    "signals": [],
    "parking": [
     {
      "name": "Devils Gulch ORV Trailhead",
-     "check": "ok",
-     "movedM": 1,
-     "lat": 47.39551,
-     "lon": -120.50062,
-     "status": "none"
+     "check": "error: <urlopen error timed out>"
     }
    ],
-   "snow": {
-    "station": "Grouse Camp",
-    "elevFt": 5390,
-    "miles": 7.9,
-    "depthIn": 9,
-    "date": "2026-12-04"
-   }
+   "snow": null
   },
   "beehive": {
    "signals": [
@@ -33,103 +23,53 @@
    "parking": [
     {
      "name": "Upper Devils Gulch ORV Trailhead",
-     "check": "ok",
-     "movedM": 1,
-     "lat": 47.32771,
-     "lon": -120.40681,
-     "status": "none"
+     "check": "error: <urlopen error timed out>"
     },
     {
      "name": "Beehive ORV Trailhead",
-     "check": "ok",
-     "movedM": 0,
-     "lat": 47.32491,
-     "lon": -120.40201,
-     "status": "none"
+     "check": "error: <urlopen error timed out>"
     }
    ],
-   "snow": {
-    "station": "Upper Wheeler",
-    "elevFt": 4330,
-    "miles": 3.3,
-    "depthIn": 12,
-    "date": "2026-12-04"
-   }
+   "snow": null
   },
   "mission-ridge": {
    "signals": [],
    "parking": [
     {
      "name": "Mission Ridge Trailhead",
-     "check": "ok",
-     "movedM": 1,
-     "lat": 47.30501,
-     "lon": -120.43601,
-     "status": "none"
+     "check": "error: <urlopen error timed out>"
     }
    ],
-   "snow": {
-    "station": "Grouse Camp",
-    "elevFt": 5390,
-    "miles": 2.9,
-    "depthIn": 9,
-    "date": "2026-12-04"
-   }
+   "snow": null
   },
   "tronsen": {
    "signals": [],
    "parking": [
     {
      "name": "Upper Tronsen Ridge ORV Trailhead",
-     "check": "ok",
-     "movedM": 1,
-     "lat": 47.33383,
-     "lon": -120.52675,
-     "status": "none"
+     "check": "error: <urlopen error timed out>"
     },
     {
      "name": "Tronsen Ridge ORV Trailhead",
-     "check": "ok",
-     "movedM": 0,
-     "lat": 47.32794,
-     "lon": -120.5517,
-     "status": "none"
+     "check": "error: <urlopen error timed out>"
     },
     {
      "name": "Ruby Creek ORV Trailhead (north end)",
-     "check": "ok",
-     "movedM": 0,
-     "lat": 47.40994,
-     "lon": -120.60412,
-     "status": "none"
+     "check": "error: <urlopen error timed out>"
     }
    ],
-   "snow": {
-    "station": "Grouse Camp",
-    "elevFt": 5390,
-    "miles": 4.1,
-    "depthIn": 9,
-    "date": "2026-12-04"
-   }
+   "snow": null
   },
   "mad-river": {
    "signals": [],
    "parking": [
     {
      "name": "Mad River Trailhead - Lower",
-     "check": "ok",
-     "movedM": 0,
-     "lat": 47.75895,
-     "lon": -120.42654,
-     "status": "none"
+     "check": "error: <urlopen error timed out>"
     },
     {
      "name": "Mad River Trailhead - Upper",
-     "check": "ok",
-     "movedM": 1,
-     "lat": 47.84081,
-     "lon": -120.60412,
-     "status": "none"
+     "check": "error: <urlopen error timed out>"
     }
    ],
    "snow": null
@@ -146,36 +86,18 @@
    "parking": [
     {
      "name": "Chikamin ORV Trailhead",
-     "check": "ok",
-     "movedM": 0,
-     "lat": 47.91666,
-     "lon": -120.71771,
-     "status": "none"
+     "check": "error: <urlopen error timed out>"
     },
     {
      "name": "Alder Ridge ORV Trailhead",
-     "check": "ok",
-     "movedM": 1,
-     "lat": 47.85121,
-     "lon": -120.66101,
-     "status": "none"
+     "check": "error: <urlopen error timed out>"
     },
     {
      "name": "Chikamin Tie ORV Trailhead",
-     "check": "ok",
-     "movedM": 1,
-     "lat": 47.98051,
-     "lon": -120.70201,
-     "status": "none"
+     "check": "error: <urlopen error timed out>"
     }
    ],
-   "snow": {
-    "station": "Pope Ridge",
-    "elevFt": 3590,
-    "miles": 8.7,
-    "depthIn": 9,
-    "date": "2026-12-04"
-   }
+   "snow": null
   },
   "stemilt": {
    "signals": [],
@@ -189,24 +111,12 @@
      "check": "official"
     }
    ],
-   "snow": {
-    "station": "Upper Wheeler",
-    "elevFt": 4330,
-    "miles": 4.0,
-    "depthIn": 12,
-    "date": "2026-12-04"
-   }
+   "snow": null
   },
   "naneum": {
    "signals": [],
    "parking": [],
-   "snow": {
-    "station": "Trough",
-    "elevFt": 5480,
-    "miles": 5.5,
-    "depthIn": 16,
-    "date": "2026-12-04"
-   }
+   "snow": null
   },
   "taneum": {
    "signals": [
@@ -220,48 +130,25 @@
    "parking": [
     {
      "name": "South Fork Meadow Trailhead",
-     "check": "ok",
-     "movedM": 1,
-     "lat": 47.09514,
-     "lon": -120.98704,
-     "status": "none"
+     "check": "error: <urlopen error timed out>"
     },
     {
      "name": "Manastash Trailhead",
-     "check": "ok",
-     "movedM": 0,
-     "lat": 47.02489,
-     "lon": -120.93795,
-     "status": "none"
+     "check": "error: <urlopen error timed out>"
     }
    ],
    "snow": null
   },
   "little-naches": {
-   "signals": [
-    {
-     "level": "closed",
-     "text": "Longmire Meadow OHV staging is marked closed by the Forest Service.",
-     "url": "https://www.fs.usda.gov/recarea/okawen/recarea/?recid=58361",
-     "src": "official site status"
-    }
-   ],
+   "signals": [],
    "parking": [
     {
      "name": "Longmire Meadow OHV staging",
-     "check": "ok",
-     "movedM": 1,
-     "lat": 47.02738,
-     "lon": -121.15316,
-     "status": "closed"
+     "check": "error: <urlopen error timed out>"
     },
     {
      "name": "Kaner Flat Campground",
-     "check": "ok",
-     "movedM": 1,
-     "lat": 47.01101,
-     "lon": -121.13001,
-     "status": "open"
+     "check": "error: <urlopen error timed out>"
     }
    ],
    "snow": null
@@ -295,11 +182,7 @@
    "parking": [
     {
      "name": "Loop start, FS 8200 Grade Creek Rd",
-     "check": "ok",
-     "movedM": 0,
-     "lat": 47.99677,
-     "lon": -120.15148,
-     "status": "none"
+     "check": "error: <urlopen error timed out>"
     }
    ],
    "snow": null
@@ -309,19 +192,11 @@
    "parking": [
     {
      "name": "Foggy Dew Trailhead",
-     "check": "ok",
-     "movedM": 0,
-     "lat": 48.17926,
-     "lon": -120.25307,
-     "status": "none"
+     "check": "error: <urlopen error timed out>"
     },
     {
      "name": "Crater Creek Trailhead",
-     "check": "ok",
-     "movedM": 0,
-     "lat": 48.22037,
-     "lon": -120.26789,
-     "status": "none"
+     "check": "error: <urlopen error timed out>"
     }
    ],
    "snow": null
@@ -346,13 +221,7 @@
      "status": "open"
     }
    ],
-   "snow": {
-    "station": "Green Lake",
-    "elevFt": 5920,
-    "miles": 7.6,
-    "depthIn": 21,
-    "date": "2026-12-04"
-   }
+   "snow": null
   },
   "reiter": {
    "signals": [],
@@ -388,13 +257,7 @@
      "status": "open"
     }
    ],
-   "snow": {
-    "station": "Deer Pass",
-    "elevFt": 3360,
-    "miles": 20.8,
-    "depthIn": 1,
-    "date": "2026-12-04"
-   }
+   "snow": null
   },
   "elbe-hills": {
    "signals": [],
@@ -408,24 +271,18 @@
      "status": "open"
     }
    ],
-   "snow": {
-    "station": "Mowich",
-    "elevFt": 3170,
-    "miles": 11.8,
-    "depthIn": 0,
-    "date": "2026-12-04"
-   }
+   "snow": null
   }
  },
  "sources": {
-  "osm": "ok, 426 segments",
-  "usfs_trails": "ok, 102 segments, 83 trails",
-  "usfs_orv_roads": "ok, 1 roads",
+  "osm": "failed, kept last copy: all overpass servers failed",
+  "usfs_trails": "failed: <urlopen error timed out>",
+  "usfs_orv_roads": "failed: <urlopen error timed out>",
   "greendot": "ok, 2127 ORV segments, 333 street-legal-only",
-  "branches": "ok, 1038 segments",
+  "branches": "failed, kept last copy: all overpass servers failed",
   "parking": "ok",
   "fires": "ok",
   "usfs_alerts": "ok, 69 alerts scanned",
-  "snotel": "ok, 16 spots near a station, 7 readings"
+  "snotel": "failed: <urlopen error timed out>"
  }
 }
