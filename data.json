@@ -1,19 +1,16 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "spots": {
   "devils-gulch": {
-   "signals": [
-    {
-     "level": "warn",
-     "text": "The Forest Service record for Devils Gulch ORV Trailhead wasn't found in today's check.",
-     "url": "https://www.fs.usda.gov/recarea/okawen/recarea/?recid=58721",
-     "src": "parking check"
-    }
-   ],
+   "signals": [],
    "parking": [
     {
      "name": "Devils Gulch ORV Trailhead",
-     "check": "missing"
+     "check": "ok",
+     "movedM": 1,
+     "lat": 47.39551,
+     "lon": -120.50062,
+     "status": "none"
     }
    ],
    "snow": {
@@ -21,17 +18,11 @@
     "elevFt": 5390,
     "miles": 7.9,
     "depthIn": 10,
-    "date": "2026-12-11"
+    "date": "2026-12-12"
    }
   },
   "beehive": {
    "signals": [
-    {
-     "level": "warn",
-     "text": "The Forest Service record for Upper Devils Gulch ORV Trailhead wasn't found in today's check.",
-     "url": "https://www.fs.usda.gov/recarea/okawen/recarea/?recid=59053",
-     "src": "parking check"
-    },
     {
      "level": "warn",
      "text": "The Forest Service record for Beehive ORV Trailhead wasn't found in today's check.",
@@ -48,7 +39,11 @@
    "parking": [
     {
      "name": "Upper Devils Gulch ORV Trailhead",
-     "check": "missing"
+     "check": "ok",
+     "movedM": 1,
+     "lat": 47.32771,
+     "lon": -120.40681,
+     "status": "none"
     },
     {
      "name": "Beehive ORV Trailhead",
@@ -60,19 +55,22 @@
     "elevFt": 4330,
     "miles": 3.3,
     "depthIn": 9,
-    "date": "2026-12-11"
+    "date": "2026-12-12"
    }
   },
   "mission-ridge": {
-   "signals": [],
+   "signals": [
+    {
+     "level": "warn",
+     "text": "The Forest Service record for Mission Ridge Trailhead wasn't found in today's check.",
+     "url": "https://www.fs.usda.gov/recarea/okawen/recarea/?recid=58897",
+     "src": "parking check"
+    }
+   ],
    "parking": [
     {
      "name": "Mission Ridge Trailhead",
-     "check": "ok",
-     "movedM": 1,
-     "lat": 47.30501,
-     "lon": -120.43601,
-     "status": "none"
+     "check": "missing"
     }
    ],
    "snow": {
@@ -80,11 +78,17 @@
     "elevFt": 5390,
     "miles": 2.9,
     "depthIn": 10,
-    "date": "2026-12-11"
+    "date": "2026-12-12"
    }
   },
   "tronsen": {
    "signals": [
+    {
+     "level": "warn",
+     "text": "The Forest Service record for Tronsen Ridge ORV Trailhead wasn't found in today's check.",
+     "url": "https://www.fs.usda.gov/recarea/okawen/recarea/?recid=59035",
+     "src": "parking check"
+    },
     {
      "level": "warn",
      "text": "The Forest Service record for Ruby Creek ORV Trailhead (north end) wasn't found in today's check.",
@@ -103,11 +107,7 @@
     },
     {
      "name": "Tronsen Ridge ORV Trailhead",
-     "check": "ok",
-     "movedM": 0,
-     "lat": 47.32794,
-     "lon": -120.5517,
-     "status": "none"
+     "check": "missing"
     },
     {
      "name": "Ruby Creek ORV Trailhead (north end)",
@@ -119,7 +119,7 @@
     "elevFt": 5390,
     "miles": 4.1,
     "depthIn": 10,
-    "date": "2026-12-11"
+    "date": "2026-12-12"
    }
   },
   "mad-river": {
@@ -153,14 +153,8 @@
    "signals": [
     {
      "level": "warn",
-     "text": "The Forest Service record for Chikamin ORV Trailhead wasn't found in today's check.",
-     "url": "https://www.fs.usda.gov/recarea/okawen/recarea/?recid=58699",
-     "src": "parking check"
-    },
-    {
-     "level": "warn",
-     "text": "The Forest Service record for Chikamin Tie ORV Trailhead wasn't found in today's check.",
-     "url": "https://www.fs.usda.gov/recarea/okawen/recarea/?recid=58701",
+     "text": "The Forest Service record for Alder Ridge ORV Trailhead wasn't found in today's check.",
+     "url": "https://www.fs.usda.gov/recarea/okawen/recarea/?recid=58635",
      "src": "parking check"
     },
     {
@@ -173,19 +167,23 @@
    "parking": [
     {
      "name": "Chikamin ORV Trailhead",
-     "check": "missing"
-    },
-    {
-     "name": "Alder Ridge ORV Trailhead",
      "check": "ok",
-     "movedM": 1,
-     "lat": 47.85121,
-     "lon": -120.66101,
+     "movedM": 0,
+     "lat": 47.91666,
+     "lon": -120.71771,
      "status": "none"
     },
     {
-     "name": "Chikamin Tie ORV Trailhead",
+     "name": "Alder Ridge ORV Trailhead",
      "check": "missing"
+    },
+    {
+     "name": "Chikamin Tie ORV Trailhead",
+     "check": "ok",
+     "movedM": 1,
+     "lat": 47.98051,
+     "lon": -120.70201,
+     "status": "none"
     }
    ],
    "snow": {
@@ -193,7 +191,7 @@
     "elevFt": 3590,
     "miles": 8.7,
     "depthIn": 10,
-    "date": "2026-12-11"
+    "date": "2026-12-12"
    }
   },
   "stemilt": {
@@ -213,7 +211,7 @@
     "elevFt": 4330,
     "miles": 4.0,
     "depthIn": 9,
-    "date": "2026-12-11"
+    "date": "2026-12-12"
    }
   },
   "naneum": {
@@ -224,7 +222,7 @@
     "elevFt": 5480,
     "miles": 5.5,
     "depthIn": 16,
-    "date": "2026-12-11"
+    "date": "2026-12-12"
    }
   },
   "taneum": {
@@ -267,6 +265,12 @@
      "text": "Longmire Meadow OHV staging is marked closed by the Forest Service.",
      "url": "https://www.fs.usda.gov/recarea/okawen/recarea/?recid=58361",
      "src": "official site status"
+    },
+    {
+     "level": "warn",
+     "text": "The Forest Service record for Kaner Flat Campground wasn't found in today's check.",
+     "url": "https://www.fs.usda.gov/recarea/okawen/recarea/?recid=58311",
+     "src": "parking check"
     }
    ],
    "parking": [
@@ -280,11 +284,7 @@
     },
     {
      "name": "Kaner Flat Campground",
-     "check": "ok",
-     "movedM": 1,
-     "lat": 47.01101,
-     "lon": -121.13001,
-     "status": "open"
+     "check": "missing"
     }
    ],
    "snow": null
@@ -334,6 +334,12 @@
    "signals": [
     {
      "level": "warn",
+     "text": "The Forest Service record for Foggy Dew Trailhead wasn't found in today's check.",
+     "url": "https://www.fs.usda.gov/recarea/okawen/recarea/?recid=59249",
+     "src": "parking check"
+    },
+    {
+     "level": "warn",
      "text": "The Forest Service record for Crater Creek Trailhead wasn't found in today's check.",
      "url": "https://www.fs.usda.gov/recarea/okawen/recarea/?recid=59165",
      "src": "parking check"
@@ -342,11 +348,7 @@
    "parking": [
     {
      "name": "Foggy Dew Trailhead",
-     "check": "ok",
-     "movedM": 0,
-     "lat": 48.17926,
-     "lon": -120.25307,
-     "status": "none"
+     "check": "missing"
     },
     {
      "name": "Crater Creek Trailhead",
@@ -379,8 +381,8 @@
     "station": "Green Lake",
     "elevFt": 5920,
     "miles": 7.6,
-    "depthIn": 25,
-    "date": "2026-12-11"
+    "depthIn": 24,
+    "date": "2026-12-12"
    }
   },
   "reiter": {
@@ -422,7 +424,7 @@
     "elevFt": 3360,
     "miles": 20.8,
     "depthIn": 14,
-    "date": "2026-12-11"
+    "date": "2026-12-12"
    }
   },
   "elbe-hills": {
@@ -441,17 +443,17 @@
     "station": "Mowich",
     "elevFt": 3170,
     "miles": 11.8,
-    "depthIn": 6,
-    "date": "2026-12-11"
+    "depthIn": 4,
+    "date": "2026-12-12"
    }
   }
  },
  "sources": {
   "osm": "failed, kept last copy: all overpass servers failed",
-  "usfs_trails": "ok, 0 segments, 0 trails",
-  "usfs_orv_roads": "ok, 1 roads",
+  "usfs_trails": "ok, 37 segments, 28 trails",
+  "usfs_orv_roads": "ok, 0 roads",
   "greendot": "ok, 2127 ORV segments, 333 street-legal-only",
-  "branches": "ok, 1093 segments",
+  "branches": "ok, 1058 segments",
   "parking": "ok",
   "fires": "ok",
   "usfs_alerts": "ok, 69 alerts scanned",
