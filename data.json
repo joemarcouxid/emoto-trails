@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "spots": {
   "devils-gulch": {
    "signals": [],
@@ -418,11 +418,11 @@
   }
  },
  "sources": {
-  "osm": "failed, kept last copy: all overpass servers failed",
-  "usfs_trails": "ok, 37 segments, 28 trails",
+  "osm": "ok, 426 segments",
+  "usfs_trails": "ok, 102 segments, 83 trails",
   "usfs_orv_roads": "ok, 1 roads",
   "greendot": "ok, 2127 ORV segments, 333 street-legal-only",
-  "branches": "ok, 1058 segments",
+  "branches": "ok, 1038 segments",
   "parking": "ok",
   "fires": "ok",
   "usfs_alerts": "ok, 69 alerts scanned",
