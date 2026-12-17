@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "spots": {
   "devils-gulch": {
    "signals": [],
@@ -17,8 +17,8 @@
     "station": "Grouse Camp",
     "elevFt": 5390,
     "miles": 7.9,
-    "depthIn": 14,
-    "date": "2026-12-15"
+    "depthIn": 15,
+    "date": "2026-12-16"
    }
   },
   "beehive": {
@@ -52,8 +52,8 @@
     "station": "Upper Wheeler",
     "elevFt": 4330,
     "miles": 3.3,
-    "depthIn": 10,
-    "date": "2026-12-15"
+    "depthIn": 9,
+    "date": "2026-12-16"
    }
   },
   "mission-ridge": {
@@ -72,8 +72,8 @@
     "station": "Grouse Camp",
     "elevFt": 5390,
     "miles": 2.9,
-    "depthIn": 14,
-    "date": "2026-12-15"
+    "depthIn": 15,
+    "date": "2026-12-16"
    }
   },
   "tronsen": {
@@ -108,8 +108,8 @@
     "station": "Grouse Camp",
     "elevFt": 5390,
     "miles": 4.1,
-    "depthIn": 14,
-    "date": "2026-12-15"
+    "depthIn": 15,
+    "date": "2026-12-16"
    }
   },
   "mad-river": {
@@ -173,8 +173,8 @@
     "station": "Pope Ridge",
     "elevFt": 3590,
     "miles": 8.7,
-    "depthIn": 10,
-    "date": "2026-12-15"
+    "depthIn": 11,
+    "date": "2026-12-16"
    }
   },
   "stemilt": {
@@ -193,8 +193,8 @@
     "station": "Upper Wheeler",
     "elevFt": 4330,
     "miles": 4.0,
-    "depthIn": 10,
-    "date": "2026-12-15"
+    "depthIn": 9,
+    "date": "2026-12-16"
    }
   },
   "naneum": {
@@ -204,8 +204,8 @@
     "station": "Trough",
     "elevFt": 5480,
     "miles": 5.5,
-    "depthIn": 17,
-    "date": "2026-12-15"
+    "depthIn": 16,
+    "date": "2026-12-16"
    }
   },
   "taneum": {
@@ -350,8 +350,8 @@
     "station": "Green Lake",
     "elevFt": 5920,
     "miles": 7.6,
-    "depthIn": 30,
-    "date": "2026-12-15"
+    "depthIn": 33,
+    "date": "2026-12-16"
    }
   },
   "reiter": {
@@ -392,8 +392,8 @@
     "station": "Deer Pass",
     "elevFt": 3360,
     "miles": 20.8,
-    "depthIn": 14,
-    "date": "2026-12-15"
+    "depthIn": 19,
+    "date": "2026-12-16"
    }
   },
   "elbe-hills": {
@@ -412,20 +412,20 @@
     "station": "Mowich",
     "elevFt": 3170,
     "miles": 11.8,
-    "depthIn": 3,
-    "date": "2026-12-15"
+    "depthIn": 2,
+    "date": "2026-12-16"
    }
   }
  },
  "sources": {
-  "osm": "ok, 426 segments",
-  "usfs_trails": "ok, 102 segments, 83 trails",
+  "osm": "failed, kept last copy: all overpass servers failed",
+  "usfs_trails": "ok, 37 segments, 28 trails",
   "usfs_orv_roads": "ok, 1 roads",
   "greendot": "ok, 2127 ORV segments, 333 street-legal-only",
-  "branches": "failed, kept last copy: all overpass servers failed",
+  "branches": "ok, 1058 segments",
   "parking": "ok",
   "fires": "ok",
-  "usfs_alerts": "ok, 69 alerts scanned",
+  "usfs_alerts": "ok, 64 alerts scanned",
   "snotel": "ok, 16 spots near a station, 7 readings"
  }
 }
