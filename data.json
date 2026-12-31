@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "spots": {
   "devils-gulch": {
    "signals": [],
@@ -17,8 +17,8 @@
     "station": "Grouse Camp",
     "elevFt": 5390,
     "miles": 7.9,
-    "depthIn": 31,
-    "date": "2026-12-29"
+    "depthIn": 32,
+    "date": "2026-12-30"
    }
   },
   "beehive": {
@@ -45,8 +45,8 @@
     "station": "Upper Wheeler",
     "elevFt": 4330,
     "miles": 3.3,
-    "depthIn": 25,
-    "date": "2026-12-29"
+    "depthIn": 29,
+    "date": "2026-12-30"
    }
   },
   "mission-ridge": {
@@ -65,8 +65,8 @@
     "station": "Grouse Camp",
     "elevFt": 5390,
     "miles": 2.9,
-    "depthIn": 31,
-    "date": "2026-12-29"
+    "depthIn": 32,
+    "date": "2026-12-30"
    }
   },
   "tronsen": {
@@ -101,8 +101,8 @@
     "station": "Grouse Camp",
     "elevFt": 5390,
     "miles": 4.1,
-    "depthIn": 31,
-    "date": "2026-12-29"
+    "depthIn": 32,
+    "date": "2026-12-30"
    }
   },
   "mad-river": {
@@ -159,8 +159,8 @@
     "station": "Pope Ridge",
     "elevFt": 3590,
     "miles": 8.7,
-    "depthIn": 29,
-    "date": "2026-12-29"
+    "depthIn": 30,
+    "date": "2026-12-30"
    }
   },
   "stemilt": {
@@ -179,8 +179,8 @@
     "station": "Upper Wheeler",
     "elevFt": 4330,
     "miles": 4.0,
-    "depthIn": 25,
-    "date": "2026-12-29"
+    "depthIn": 29,
+    "date": "2026-12-30"
    }
   },
   "naneum": {
@@ -190,8 +190,8 @@
     "station": "Trough",
     "elevFt": 5480,
     "miles": 5.5,
-    "depthIn": 34,
-    "date": "2026-12-29"
+    "depthIn": 40,
+    "date": "2026-12-30"
    }
   },
   "taneum": {
@@ -330,7 +330,7 @@
     "elevFt": 5920,
     "miles": 7.6,
     "depthIn": 62,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    }
   },
   "reiter": {
@@ -372,7 +372,7 @@
     "elevFt": 3360,
     "miles": 20.8,
     "depthIn": 40,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    }
   },
   "elbe-hills": {
@@ -391,8 +391,8 @@
     "station": "Mowich",
     "elevFt": 3170,
     "miles": 11.8,
-    "depthIn": 2,
-    "date": "2026-12-29"
+    "depthIn": 1,
+    "date": "2026-12-30"
    }
   }
  },
