@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "spots": {
   "devils-gulch": {
    "signals": [],
@@ -18,7 +18,7 @@
     "elevFt": 5390,
     "miles": 7.9,
     "depthIn": 32,
-    "date": "2026-12-30"
+    "date": "2026-12-31"
    }
   },
   "beehive": {
@@ -45,8 +45,8 @@
     "station": "Upper Wheeler",
     "elevFt": 4330,
     "miles": 3.3,
-    "depthIn": 29,
-    "date": "2026-12-30"
+    "depthIn": 28,
+    "date": "2026-12-31"
    }
   },
   "mission-ridge": {
@@ -66,7 +66,7 @@
     "elevFt": 5390,
     "miles": 2.9,
     "depthIn": 32,
-    "date": "2026-12-30"
+    "date": "2026-12-31"
    }
   },
   "tronsen": {
@@ -102,7 +102,7 @@
     "elevFt": 5390,
     "miles": 4.1,
     "depthIn": 32,
-    "date": "2026-12-30"
+    "date": "2026-12-31"
    }
   },
   "mad-river": {
@@ -160,7 +160,7 @@
     "elevFt": 3590,
     "miles": 8.7,
     "depthIn": 30,
-    "date": "2026-12-30"
+    "date": "2026-12-31"
    }
   },
   "stemilt": {
@@ -179,8 +179,8 @@
     "station": "Upper Wheeler",
     "elevFt": 4330,
     "miles": 4.0,
-    "depthIn": 29,
-    "date": "2026-12-30"
+    "depthIn": 28,
+    "date": "2026-12-31"
    }
   },
   "naneum": {
@@ -329,8 +329,8 @@
     "station": "Green Lake",
     "elevFt": 5920,
     "miles": 7.6,
-    "depthIn": 62,
-    "date": "2026-12-30"
+    "depthIn": 60,
+    "date": "2026-12-31"
    }
   },
   "reiter": {
@@ -371,8 +371,8 @@
     "station": "Deer Pass",
     "elevFt": 3360,
     "miles": 20.8,
-    "depthIn": 40,
-    "date": "2026-12-30"
+    "depthIn": 39,
+    "date": "2026-12-31"
    }
   },
   "elbe-hills": {
@@ -392,7 +392,7 @@
     "elevFt": 3170,
     "miles": 11.8,
     "depthIn": 1,
-    "date": "2026-12-30"
+    "date": "2026-12-31"
    }
   }
  },
